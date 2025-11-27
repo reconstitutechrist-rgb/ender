@@ -1,0 +1,33 @@
+{
+  "name": "ender",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Coding Agent with persistent memory and phased implementation",
+  "author": "William",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web": "turbo dev --filter=@ender/web",
+    "dev:api": "turbo dev --filter=@ender/api",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "clean": "turbo clean",
+    "db:generate": "pnpm --filter @ender/db generate",
+    "db:migrate": "pnpm --filter @ender/db migrate",
+    "db:seed": "pnpm --filter @ender/db seed",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "prettier": "^3.2.4",
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}
